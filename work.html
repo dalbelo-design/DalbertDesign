@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Case studies and engagements by Dalbert Design × CivicMakers across housing, workforce, and community engagement." />
-  <title>Our Work — Dalbert Design × CivicMakers</title>
+  <meta name="description" content="Projects by Dalbert Design in guaranteed income, homelessness planning, workforce, and lived experience leadership in Contra Costa County and beyond." />
+  <title>Our Work — Dalbert Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -218,20 +218,36 @@
     .t-attr{font-size:.85rem;font-weight:700;color:var(--ink);}
     .t-role{font-size:.8rem;color:#6b6b6b;margin-top:2px;}
     @media(max-width:640px){.case-card{padding:32px 24px;}}
+      .inner{max-width:1100px;margin:0 auto;}
+    .credit{font-size:.8rem;color:#6b6b6b;margin-top:20px;max-width:720px;}
+    .credit a{text-decoration:underline;}
+    .ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:52px;align-items:end;}
+    .rung{border-radius:var(--r-md);padding:20px 16px;background:var(--mist);color:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;}
+    .rung b{font-family:var(--font-display);font-size:1.1rem;line-height:1.15;display:block;margin-bottom:6px;}
+    .rung span{font-size:.82rem;line-height:1.45;}
+    .rung:nth-child(1){min-height:130px}.rung:nth-child(2){min-height:165px}.rung:nth-child(3){min-height:200px;background:#dfe7e2}
+    .rung:nth-child(4){min-height:235px;background:#b9ccc3}.rung:nth-child(5){min-height:270px;background:var(--sage);color:#fff}
+    .rung:nth-child(6){min-height:310px;background:#c03220;color:#fff}
+    .offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px;}
+    .partner-row{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start;margin-top:12px;}
+    .txt-link{font-weight:600;color:var(--signal);display:inline-block;margin-top:16px;}
+    .worked{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;}
+    @media(max-width:900px){.offer-grid{grid-template-columns:1fr;}.partner-row{grid-template-columns:1fr;gap:20px;}
+      .ladder{grid-template-columns:1fr;}.ladder .rung{min-height:0;}
+      .rung:nth-child(1){margin-right:40%}.rung:nth-child(2){margin-right:32%}.rung:nth-child(3){margin-right:24%}.rung:nth-child(4){margin-right:16%}.rung:nth-child(5){margin-right:8%}}
   </style>
 </head>
 <body>
 <nav id="main-nav">
   <a href="index.html" class="nav-logo">
     <span class="nav-logo-dot"></span>
-    Dalbert&thinsp;&times;&thinsp;CivicMakers
+    Dalbert Design
   </a>
   <div class="nav-links">
     <a href="index.html" class="">Home</a>
     <a href="services.html" class="">Services</a>
     <a href="work.html" class="active">Our Work</a>
     <a href="about.html" class="">About</a>
-    <a href="our-guide.html" class="">Our Guide</a>
     <a href="contact.html" class="nav-cta">Work with us</a>
   </div>
   <div class="nav-hamburger" role="button" aria-label="Open menu" tabindex="0">
@@ -244,7 +260,7 @@
     <div class="nav-drawer-close">
       <div class="nav-drawer-logo">
         <span class="nav-drawer-logo-dot"></span>
-        D&thinsp;&times;&thinsp;CM
+        Dalbert Design
       </div>
       <button class="nav-drawer-x" id="nav-close" aria-label="Close menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -255,45 +271,38 @@
       <a href="services.html" class="">Services</a>
       <a href="work.html" class="active">Our Work</a>
       <a href="about.html" class="">About</a>
-      <a href="our-guide.html" class="">Our Guide</a>
     </div>
     <div class="nav-drawer-cta"><a href="contact.html">Work with us</a></div>
   </div>
 </div>
 <div class="page-hero">
   <div class="page-hero-inner">
-    <div class="section-eyebrow fade-up">Case studies &amp; engagements</div>
-    <h1 class="section-title fade-up">Work that <em>moves the lines.</em></h1>
-    <p class="section-body fade-up">Real projects across housing, workforce development, community engagement, and public service design — where lived experience and human-centered design worked alongside county departments, state agencies, and community organizations to produce outcomes that neither could achieve working alone.</p>
-  </div>
-</div>
-
-<div class="filter-bar">
-  <div class="filter-inner">
-    <button class="filter-btn active" data-filter="all">All work</button>
-    <button class="filter-btn" data-filter="housing">Housing &amp; Homelessness</button>
-    <button class="filter-btn" data-filter="workforce">Workforce</button>
-    <button class="filter-btn" data-filter="engagement">Community Engagement</button>
-    <button class="filter-btn" data-filter="planning">Strategic Planning</button>
-    <button class="filter-btn" data-filter="training">Training</button>
+    <h1 class="section-title fade-up">Work that <em>moves the lines</em></h1>
+    <p class="section-body fade-up">Projects where people who had lived through a system helped decide how it should work.</p>
   </div>
 </div>
 
 <section style="background:var(--white);">
   <div class="inner">
-    <div class="section-eyebrow signal fade-up">Selected engagements</div>
-    <h2 class="section-title fade-up">A decade of work<br><em>across California.</em></h2>
-    <div class="cases-list" id="cases-list">
-
+    <div class="cases-list" style="margin-top:0;">
+      <div class="case-card lead-d fade-up">
+        <div class="case-top"><span class="tag">2021 – 2024</span><span class="tag">Guaranteed income</span><span class="tag">Community-led design</span></div>
+        <div class="case-title">CoCo Go BIG and Mobility LABs of East Contra Costa</div>
+        <div class="case-client">RCF Connects · Robin Hood Foundation</div>
+        <p class="case-desc">Loren joined Mobility LABs as a participant and became its program manager. Leadership cohorts turned into resident action teams, and those residents designed a guaranteed income pilot for 30 of their neighbors. The initiative’s national evaluation names the East Contra Costa site as an example of “defer to,” the furthest point on the Spectrum of Community Engagement to Ownership.</p>
+        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text" style="display:flex;flex-direction:column;gap:6px;"><span>30 residents received six months of guaranteed income</span><span>Our coalition helped win $4.25 million for a county pilot</span></div></div>
+        <a href="coco-go-big.html" class="txt-link">Read the full story →</a>
+      </div>
       <div class="case-card lead-d fade-up" data-cats="housing planning">
         <div class="case-top">
-          <span class="tag tag-sage">Dalbert Design</span>
-          <span class="tag" style="background:var(--gold-lt);color:var(--gold);border-color:transparent;">Current · 2026</span>
+          
+          <span class="tag tag-sage">With Focus Strategies</span>
+          <span class="tag">Current · 2026</span>
           <span class="tag">Strategic Planning</span>
         </div>
         <div class="case-title">Contra Costa County Strategic Action Plan on Homelessness</div>
-        <div class="case-client">Contra Costa County · Focus Strategies · All Home</div>
-        <p class="case-desc">Loren serves as a lived experience consultant to Focus Strategies in the development of Contra Costa County's countywide Strategic Action Plan on Homelessness — a 16-month, cross-departmental planning process involving the County Administrator's Office, Health Department, Conservation and Development, Employment and Human Services, Probation, and the Housing Authority. Working directly alongside county department leadership, Loren provides critical insight on reducing barriers to access, improving system navigation, and strengthening engagement with services. His contributions are reflected in the Plan's core commitments: that the county integrate lived experience into decision-making, implementation, and evaluation — including reserved seats for people with lived experience on the new Homelessness Solutions Implementation Committee that will oversee the plan going forward.</p>
+        <div class="case-client">Contra Costa County · All Home</div>
+        <p class="case-desc">Loren serves as a lived experience consultant to <a href="https://focusstrategies.net/" target="_blank" rel="noopener" style="color:var(--signal);font-weight:600;">Focus Strategies ↗</a> in the development of Contra Costa County's countywide Strategic Action Plan on Homelessness — a 16-month, cross-departmental planning process involving the County Administrator's Office, Health Department, Conservation and Development, Employment and Human Services, Probation, and the Housing Authority. Working directly alongside county department leadership, Loren provides critical insight on reducing barriers to access, improving system navigation, and strengthening engagement with services. His contributions are reflected in the Plan's core commitments: that the county integrate lived experience into decision-making, implementation, and evaluation — including reserved seats for people with lived experience on the new Homelessness Solutions Implementation Committee that will oversee the plan going forward.</p>
         <div class="case-outcome">
           <div class="outcome-dot"></div>
           <div class="outcome-text" style="display:flex;flex-direction:column;gap:6px;">
@@ -303,7 +312,7 @@
         </div>
       </div>
       <div class="case-card lead-both fade-up" data-cats="housing workforce">
-        <div class="case-top"><span class="tag tag-gold">Partnership</span><span class="tag">Housing + Workforce</span></div>
+        <div class="case-top"><span class="tag tag-gold">With CivicMakers</span><span class="tag">Housing + Workforce</span></div>
         <div class="case-title">Connecting Homelessness Services to Workforce Development</div>
         <div class="case-client">Contra Costa County · California Workforce Accelerator Fund 8.0</div>
         <p class="case-desc">Part of California's statewide Workforce Accelerator Fund 8.0 — a CWDB initiative specifically designed to build cross-system strategies between the workforce development system and the homeless Continuum of Care. Together, Loren and CivicMakers worked as a team: Loren's lived experience as someone who had navigated both systems surfaced exactly where the gaps were and what a real pathway would require; CivicMakers provided human-centered design and technical assistance to build the structures that made it work, culminating in the formal integration of the Workforce Development Board into the county's continuum of care for people experiencing homelessness.</p>
@@ -315,86 +324,13 @@
           </div>
         </div>
       </div>
-      <div class="case-card lead-d fade-up" data-cats="housing planning workforce engagement">
-        <div class="case-top">
-          <span class="tag tag-sage">Dalbert Design</span>
-          <span class="tag">2019 – 2024</span>
-          <span class="tag">Guaranteed Income</span>
-          <span class="tag">Community-Led Design</span>
-        </div>
-        <div class="case-title">East Contra Costa Mobility LABs Initiative</div>
-        <div class="case-client">Robin Hood Foundation · RCF Connects · Contra Costa County</div>
-        <p class="case-desc">This is the origin story of everything that came after. What started as Loren joining the Mobility LABs initiative as a <strong>community participant</strong> became one of the most documented examples of what happens when you put lived experience at the helm of a program — not just at the table.</p>
-        <p class="case-desc" style="margin-top:12px;">As trust deepened, Loren moved into a <strong>program manager role</strong> — then into co-designer. Working alongside the community and RCF Connects staff in East Contra Costa, he helped expand the initiative's vision from direct service delivery toward something more comprehensive: <strong>resident-led action teams</strong> that identified Guaranteed Income as a viable economic floor for Antioch families. That required building consensus among stakeholders with different perspectives. The team did the work.</p>
-        <p class="case-desc" style="margin-top:12px;">The work produced two durable outcomes. The first was <strong>Comment Studio</strong> — the community engagement and narrative infrastructure that grew out of the Mobility LABs model (formerly Mobility LABs of East Contra Costa, now operating as the platform for civic signal work in the county). The second was the <strong>CoCo Go BIG Guaranteed Income Pilot</strong>, launched January 2024: 20 adult residents receiving $400/month and 10 transitional-age youth receiving $200/month for six months — the first GI pilot in Contra Costa County, built from the ground up by the people it served.</p>
-        <p class="case-desc" style="margin-top:12px;">The GI advocacy campaign that followed — rooted in the data, stories, and relationships built through Mobility LABs — helped catalyze <strong>$4.25 million in county investment</strong> to continue and expand guaranteed income pilots across Contra Costa.</p>
-        <p class="case-desc" style="margin-top:12px; font-style:italic; color:#767676; font-size:.85rem;">Named in the Robin Hood Foundation / Equal Measure Year 3 Evaluation Report (January 2025) as a leading example of community-led design reaching Phase 5 of the Spectrum of Community Engagement to Ownership — <em>defer to community</em>. Cited specifically for hiring residents with lived experience of homelessness and poverty into leadership positions as a signal of sincere commitment and a driver of trust-based, transformative outcomes.</p>
-        <div class="case-outcome" style="margin-top:24px;">
-          <div class="outcome-dot"></div>
-          <div class="outcome-text" style="display:flex;flex-direction:column;gap:6px;">
-            <span>Participant → Program Manager → Co-Designer: full arc within one initiative</span>
-            <span>Comment Studio launched as community-owned civic infrastructure platform</span>
-            <span>CoCo Go BIG GI Pilot launched January 2024 — first in Contra Costa County</span>
-            <span>$4.25M in county funding secured for continued guaranteed income pilots</span>
-            <span>Featured in Robin Hood / Equal Measure national evaluation report, January 2025</span>
-          </div>
-        </div>
-      </div>
       <div class="case-card lead-both fade-up" data-cats="housing planning">
-        <div class="case-top"><span class="tag tag-gold">Partnership</span><span class="tag">Civic Leadership Training</span></div>
+        <div class="case-top"><span class="tag tag-gold">With CivicMakers</span><span class="tag">Civic Leadership Training</span></div>
         <div class="case-title">Lived Experience Leadership Institute (LELI)</div>
         <div class="case-client">leli.design · Customizable to any municipality</div>
-        <p class="case-desc">A universal framework for training people with lived experience in civic intelligence research, AI-directed analysis, and policy engagement — our methodology, codified as a training program that municipalities can adopt and customize.</p>
+        <p class="case-desc">A universal framework for training people with lived experience in civic intelligence research, AI-directed analysis, and policy engagement — our shared methodology, codified as a training program that municipalities can adopt and customize.</p>
         <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">Available as a customizable framework · <a href="https://leli.design" style="color:var(--signal);">leli.design ↗</a></div></div>
       </div>
-      <div class="case-card lead-c fade-up" data-cats="engagement housing">
-        <div class="case-top"><span class="tag tag-signal">CivicMakers</span><span class="tag">Engagement + Housing</span></div>
-        <div class="case-title">Co-creating Accessible Affordable Housing with Seniors, Unhoused Communities &amp; People with Disabilities</div>
-        <div class="case-client">Bay Area Housing Authority</div>
-        <p class="case-desc">A co-design process centering multiple vulnerable populations to shape accessible affordable housing policy — moving from listening sessions to actionable design recommendations with real community ownership.</p>
-        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">Policy recommendations adopted · Accessible design requirements strengthened</div></div>
-      </div>
-      <div class="case-card lead-c fade-up" data-cats="workforce engagement">
-        <div class="case-top"><span class="tag tag-signal">CivicMakers</span><span class="tag">Workforce + Engagement</span></div>
-        <div class="case-title">Uplifting the Voices and Needs of Women Entering the Trades</div>
-        <div class="case-client">California Workforce Development</div>
-        <p class="case-desc">A service design engagement surfacing structural barriers women face entering trade careers. Participatory research, co-design sessions, and actionable recommendations for workforce development programs statewide.</p>
-        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">Recommendations integrated into statewide workforce program design</div></div>
-      </div>
-      <div class="case-card lead-c fade-up" data-cats="planning training">
-        <div class="case-top"><span class="tag tag-signal">CivicMakers</span><span class="tag">Innovation Lab</span></div>
-        <div class="case-title">CA Health &amp; Human Services Innovation Lab</div>
-        <div class="case-client">California Health &amp; Human Services Agency</div>
-        <p class="case-desc">Multi-year engagement supporting the CA HHS Innovation Lab with co-design and facilitation for agency staff at all levels. Built internal capacity for collaborative problem-solving across California's largest health and human services system.</p>
-        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">"Exceeds expectations" — Director, Office of Innovation, CA HHS</div></div>
-      </div>
-      <div class="case-card lead-c fade-up" data-cats="engagement planning">
-        <div class="case-top"><span class="tag tag-signal">CivicMakers</span><span class="tag">Strategic Planning</span></div>
-        <div class="case-title">Community Advisory Board Strategic Plan</div>
-        <div class="case-client">City of Santa Rosa</div>
-        <p class="case-desc">An iterative strategic planning process charting an actionable roadmap for Santa Rosa's Community Advisory Board — with robust engagement from both City staff and community to build capacity and cultivate long-term ownership.</p>
-        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">Contract extended for implementation coaching · Workplans mapped to strategy</div></div>
-      </div>
-      <div class="case-card lead-c fade-up" data-cats="training planning">
-        <div class="case-top"><span class="tag tag-signal">CivicMakers</span><span class="tag">Training + HCD</span></div>
-        <div class="case-title">Human-Centered Design Training for Municipal Staff</div>
-        <div class="case-client">City of San José</div>
-        <p class="case-desc">A multi-year training partnership building HCD capacity across City of San José departments — creating space for staff to experience collaborative problem solving and embedding a design culture from the inside out.</p>
-        <div class="case-outcome"><div class="outcome-dot"></div><div class="outcome-text">Long-term partnership · HCD practice embedded across multiple departments</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="background:var(--paper);">
-  <div class="inner">
-    <div class="section-eyebrow fade-up">What partners say</div>
-    <h2 class="section-title fade-up">The kind of work that <em>changes things.</em></h2>
-    <div class="t-stack">
-      <div class="t-card fade-up"><p class="t-quote">"This has been a tremendous effort and exceeds expectations of what I expected we'd be able to accomplish through your involvement in this planning grant. This may change the game when it comes to connecting our unhoused to workforce services that can set them on a path to stability."</p><div class="t-attr">Chaeny Emanavin</div><div class="t-role">Director, Office of Innovation · California Health and Human Services</div></div>
-      <div class="t-card fade-up"><p class="t-quote">"We are incredibly grateful for the opportunity to partner on this project. Throughout the process, we felt genuinely supported and cared for, and we are very pleased with both the outcome and the collaborative experience alongside our participants."</p><div class="t-attr">Atalie Oliva</div><div class="t-role">Community Education Specialist · Cerritos College</div></div>
-      <div class="t-card fade-up"><p class="t-quote">"CivicMakers was instrumental in helping us explore new innovative practices. With their help, we were able to experiment with cutting-edge techniques to engage the public and improve services."</p><div class="t-attr">City Partner</div><div class="t-role">City of Fremont · Smart City Action Strategy</div></div>
-      <div class="t-card fade-up"><p class="t-quote">"CivicMakers provided a creative and engaging process to co-create a strategic plan with our Community Advisory Board, along with tools and techniques that we will continue to use in our engagement efforts."</p><div class="t-attr">City of Santa Rosa</div><div class="t-role">Community Advisory Board Strategic Plan</div></div>
     </div>
   </div>
 </section>
@@ -406,9 +342,9 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <h3><span class="footer-brand-dot"></span>Dalbert&thinsp;&times;&thinsp;CivicMakers</h3>
-      <p>A lived experience–led civic design partnership combining firsthand community knowledge with a decade of human-centered design practice.</p>
-      <p style="margin-top:16px;font-size:.8rem;">Dalbert Design × CivicMakers · Bay Area, California<br/>Fiscally sponsored by Realize Impact, a 501(c)(3) public charity.</p>
+      <h3><span class="footer-brand-dot"></span>Dalbert Design</h3>
+      <p>A lived experience–led practice helping institutions and communities move decisions closer to the people they affect.</p>
+      <p style="margin-top:16px;font-size:.8rem;">Antioch, California<br/>Fiscally sponsored by Realize Impact, a 501(c)(3) public charity.</p>
     </div>
     <div class="footer-col">
       <h4>Site</h4>
@@ -416,30 +352,28 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="work.html">Our Work</a></li>
+        <li><a href="coco-go-big.html">CoCo Go BIG</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="our-guide.html">Our Guide</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Organizations</h4>
+      <h4>Partners</h4>
       <ul>
-        <li><a href="https://dalbert.design" target="_blank" rel="noopener">Dalbert Design</a></li>
+        <li><a href="https://focusstrategies.net/" target="_blank" rel="noopener">Focus Strategies</a></li>
         <li><a href="https://civicmakers.com" target="_blank" rel="noopener">CivicMakers</a></li>
-        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Connect</h4>
       <ul>
         <li><a href="contact.html">Get in touch</a></li>
-        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI Framework</a></li>
+        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 Dalbert Design &amp; CivicMakers. All rights reserved.</span>
-    <span><a href="https://dalbert.design">dalbert.design</a> &nbsp;×&nbsp; <a href="https://civicmakers.com">civicmakers.com</a></span>
+    <span>© 2026 Dalbert Design. All rights reserved.</span>
+    <span><a href="index.html">dalbert.design</a></span>
   </div>
 </footer><script>
   /* NAV scroll */
@@ -475,18 +409,6 @@
     document.addEventListener('keydown', e => { if (e.key==='Escape') closeDrawer(); });
     drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeDrawer));
   })();
-</script>
-<script>
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const f = btn.dataset.filter;
-      document.querySelectorAll('.case-card').forEach(c => {
-        c.style.display = (f==='all' || (c.dataset.cats||'').includes(f)) ? '' : 'none';
-      });
-    });
-  });
 </script>
 </body>
 </html>

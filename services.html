@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Services offered by Dalbert Design × CivicMakers — lived experience integration, community engagement, service design, strategic planning, and more." />
-  <title>Services — Dalbert Design × CivicMakers</title>
+  <meta name="description" content="Dalbert Design helps agencies, funders, and nonprofits assess community engagement, facilitate shared decision-making, and build structures that keep power with community." />
+  <title>Services — Dalbert Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -214,20 +214,39 @@
     .proc-arrow{font-size:1.2rem;color:rgba(255,255,255,.4);}
     @media(max-width:800px){.services-grid,.serve-grid{grid-template-columns:1fr;}}
     @media(max-width:640px){.process-nodes{flex-direction:column;align-items:flex-start;}.proc-arrow{transform:rotate(90deg);}}
+      .phase{background:var(--paper);border-radius:var(--r-md);padding:44px 36px;position:relative;overflow:hidden;}
+    .phase-title{font-family:var(--font-display);font-size:1.3rem;font-weight:800;line-height:1.2;margin-bottom:16px;letter-spacing:-.02em;}
+    .phase-desc{font-size:.95rem;color:#555;line-height:1.7;}
+    .inner{max-width:1100px;margin:0 auto;}
+    .credit{font-size:.8rem;color:#6b6b6b;margin-top:20px;max-width:720px;}
+    .credit a{text-decoration:underline;}
+    .ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:52px;align-items:end;}
+    .rung{border-radius:var(--r-md);padding:20px 16px;background:var(--mist);color:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;}
+    .rung b{font-family:var(--font-display);font-size:1.1rem;line-height:1.15;display:block;margin-bottom:6px;}
+    .rung span{font-size:.82rem;line-height:1.45;}
+    .rung:nth-child(1){min-height:130px}.rung:nth-child(2){min-height:165px}.rung:nth-child(3){min-height:200px;background:#dfe7e2}
+    .rung:nth-child(4){min-height:235px;background:#b9ccc3}.rung:nth-child(5){min-height:270px;background:var(--sage);color:#fff}
+    .rung:nth-child(6){min-height:310px;background:#c03220;color:#fff}
+    .offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px;}
+    .partner-row{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start;margin-top:12px;}
+    .txt-link{font-weight:600;color:var(--signal);display:inline-block;margin-top:16px;}
+    .worked{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;}
+    @media(max-width:900px){.offer-grid{grid-template-columns:1fr;}.partner-row{grid-template-columns:1fr;gap:20px;}
+      .ladder{grid-template-columns:1fr;}.ladder .rung{min-height:0;}
+      .rung:nth-child(1){margin-right:40%}.rung:nth-child(2){margin-right:32%}.rung:nth-child(3){margin-right:24%}.rung:nth-child(4){margin-right:16%}.rung:nth-child(5){margin-right:8%}}
   </style>
 </head>
 <body>
 <nav id="main-nav">
   <a href="index.html" class="nav-logo">
     <span class="nav-logo-dot"></span>
-    Dalbert&thinsp;&times;&thinsp;CivicMakers
+    Dalbert Design
   </a>
   <div class="nav-links">
     <a href="index.html" class="">Home</a>
     <a href="services.html" class="active">Services</a>
     <a href="work.html" class="">Our Work</a>
     <a href="about.html" class="">About</a>
-    <a href="our-guide.html" class="">Our Guide</a>
     <a href="contact.html" class="nav-cta">Work with us</a>
   </div>
   <div class="nav-hamburger" role="button" aria-label="Open menu" tabindex="0">
@@ -240,7 +259,7 @@
     <div class="nav-drawer-close">
       <div class="nav-drawer-logo">
         <span class="nav-drawer-logo-dot"></span>
-        D&thinsp;&times;&thinsp;CM
+        Dalbert Design
       </div>
       <button class="nav-drawer-x" id="nav-close" aria-label="Close menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -251,61 +270,39 @@
       <a href="services.html" class="active">Services</a>
       <a href="work.html" class="">Our Work</a>
       <a href="about.html" class="">About</a>
-      <a href="our-guide.html" class="">Our Guide</a>
     </div>
     <div class="nav-drawer-cta"><a href="contact.html">Work with us</a></div>
   </div>
 </div>
 <div class="page-hero">
   <div class="page-hero-inner">
-    <div class="section-eyebrow fade-up">What we offer</div>
-    <h1 class="section-title fade-up">A fuller range of services<br><em>than either of us alone.</em></h1>
-    <p class="section-body fade-up">Our partnership gives clients access to capabilities neither organization offers independently — combining rigorous human-centered design methods with the firsthand knowledge of people who have lived the experiences your programs are designed to address.</p>
+    <h1 class="section-title fade-up">From asking for input <em>to sharing the decision</em></h1>
+    <p class="section-body fade-up">Three ways we help institutions and communities move along the Spectrum of Community Engagement to Ownership, and the lived experience practice underneath them.</p>
   </div>
 </div>
 
 <section style="background:var(--white);">
   <div class="inner">
-    <div class="section-eyebrow signal fade-up">Six service areas</div>
-    <h2 class="section-title fade-up">Everything your initiative needs<br><em>in one partnership.</em></h2>
+    <h2 class="section-title fade-up">Shifting who decides</h2>
+    <div class="offer-grid">
+      <div class="phase phase-a fade-up"><div class="phase-title">Find where engagement really sits</div><p class="phase-desc">We look at who sets the agenda, who gets paid, who votes, and what happens to community input. You get an honest picture of where you are and what it would take to move.</p></div>
+      <div class="phase phase-b fade-up"><div class="phase-title">Facilitate the shift</div><p class="phase-desc">We work with staff and residents together, including the hard conversations about control, risk, and trust that come up when decisions start to change hands.</p></div>
+      <div class="phase phase-c fade-up"><div class="phase-title">Build what holds it in place</div><p class="phase-desc">Voting seats, pay, community-led design, and decision rights in writing, so the shift outlasts one project or one supportive leader.</p></div>
+    </div><p class="credit">The Spectrum of Community Engagement to Ownership was created by Rosa González of <a href="https://www.facilitatingpower.com/spectrum_of_community_engagement_to_ownership" target="_blank" rel="noopener">Facilitating Power</a>. Descriptions here are in our own words.</p>
+  </div>
+</section>
+
+<section style="background:var(--paper);">
+  <div class="inner">
+    <h2 class="section-title fade-up">The practice underneath</h2>
+    <p class="section-body fade-up">Community can’t lead a process that was never built for them to be in. This is the groundwork.</p>
     <div class="services-grid fade-up">
-      <div class="svc lead-d">
-        <span class="tag tag-sage" style="margin-bottom:20px;display:inline-block;">Dalbert Design</span>
-        <h3>Lived Experience Integration</h3>
-        <p>Advisor selection, compensation frameworks, pre-implementation review, and ongoing feedback mechanisms that keep community intelligence reaching decision-makers throughout your project lifecycle.</p>
-        <div class="svc-tags"><span class="tag">Advisor frameworks</span><span class="tag">Compensation structures</span><span class="tag">Feedback loops</span></div>
-      </div>
-      <div class="svc lead-c">
-        <span class="tag tag-signal" style="margin-bottom:20px;display:inline-block;">CivicMakers</span>
-        <h3>Community &amp; Stakeholder Engagement</h3>
-        <p>Trust-first strategies built with the communities they serve. Plain language, pop-up workshops, customized outreach, and co-design sessions that surface genuine insight rather than performed consensus.</p>
-        <div class="svc-tags"><span class="tag">Engagement strategy</span><span class="tag">Co-design sessions</span><span class="tag">Outreach materials</span></div>
-      </div>
-      <div class="svc lead-c">
-        <span class="tag tag-signal" style="margin-bottom:20px;display:inline-block;">CivicMakers</span>
-        <h3>Service Design &amp; Evaluation</h3>
-        <p>Centering programs around real needs through participatory research. Service blueprints, actionable evaluation reports, and prototypes for improvement — tested with the people they're built for.</p>
-        <div class="svc-tags"><span class="tag">Service blueprints</span><span class="tag">Evaluation reports</span><span class="tag">Participatory research</span></div>
-      </div>
-      <div class="svc lead-both">
-        <span class="tag tag-gold" style="margin-bottom:20px;display:inline-block;">Partnership strength</span>
-        <h3>Strategic &amp; Implementation Planning</h3>
-        <p>Homelessness strategic plans and departmental roadmaps that connect policy intent to on-the-ground reality. Lived experience analysis adds the community perspective that strengthens plan language, improves uptake, and produces better long-term outcomes.</p>
-        <div class="svc-tags"><span class="tag">Strategic plans</span><span class="tag">Implementation roadmaps</span><span class="tag">Operational protocols</span></div>
-      </div>
-      <div class="svc lead-d">
-        <span class="tag tag-sage" style="margin-bottom:20px;display:inline-block;">Dalbert Design</span>
-        <h3>Gap Analysis &amp; System Diagnostics</h3>
-        <p>We identify where referral pathways can be strengthened, where resources aren't reaching the people they're designed for, and where community experience reveals opportunities that data alone doesn't capture — informing improvements and better outcomes.</p>
-        <div class="svc-tags"><span class="tag">Gap reports</span><span class="tag">System mapping</span><span class="tag">Pathway analysis</span></div>
-      </div>
-      <div class="svc lead-both">
-        <span class="tag tag-gold" style="margin-bottom:20px;display:inline-block;">Partnership strength</span>
-        <h3>Training &amp; Capacity Building</h3>
-        <p>Interactive workshops in co-design, trauma-informed practice, and human-centered design methodology — so agencies can carry the work forward. We share our tools and we don't want dependency.</p>
-        <div class="svc-tags"><span class="tag">HCD workshops</span><span class="tag">Trauma-informed practice</span><span class="tag">Facilitation training</span></div>
-      </div>
+      <div class="svc lead-d"><h3>Lived experience integration</h3><p>Advisor selection, fair pay, review before launch, and feedback loops that keep community knowledge reaching decision-makers for the life of a project.</p></div>
+      <div class="svc lead-d"><h3>Gap analysis and system diagnostics</h3><p>Where referrals break down, where resources miss the people they’re meant for, and what residents know that the data doesn’t show.</p></div>
+      <div class="svc lead-d"><h3>Strategic and implementation planning</h3><p>Homelessness plans and department roadmaps, with community roles and decision rights written into the plan itself.</p></div>
+      <div class="svc lead-d"><h3>Leadership preparation</h3><p>Training through the Lived Experience Leadership Institute, so people step into policy rooms ready to lead. <a href="https://leli.design" target="_blank" rel="noopener" style="color:var(--signal);font-weight:600;">leli.design ↗</a></p></div>
     </div>
+    <p class="section-body fade-up" style="margin-top:36px;">We do our homelessness strategic planning, implementation planning, and evaluation with our partner <a href="https://focusstrategies.net/" target="_blank" rel="noopener" style="color:var(--signal);font-weight:600;">Focus Strategies ↗</a>. For larger service design projects or human-centered design training, we bring in our partner <a href="https://civicmakers.com" target="_blank" rel="noopener" style="color:var(--signal);font-weight:600;">CivicMakers ↗</a>.</p>
   </div>
 </section>
 
@@ -316,17 +313,11 @@
     <h2 class="section-title" style="color:var(--white);">How an engagement <em>actually unfolds.</em></h2>
     <p class="section-body" style="color:rgba(255,255,255,.75);margin-bottom:0;">Not every project uses every step — but this is the flow we return to, adapted for your context and budget.</p>
     <div class="process-nodes">
-      <div class="proc-node">Intake &amp; scoping</div>
-      <div class="proc-arrow">→</div>
-      <div class="proc-node hl">Lived experience centering</div>
-      <div class="proc-arrow">→</div>
-      <div class="proc-node">System mapping</div>
-      <div class="proc-arrow">→</div>
-      <div class="proc-node">Co-design</div>
-      <div class="proc-arrow">→</div>
-      <div class="proc-node">Deliverables &amp; handoff</div>
-      <div class="proc-arrow">→</div>
-      <div class="proc-node">Capacity transfer</div>
+      <div class="proc-node">Name where you are</div><div class="proc-arrow">→</div>
+      <div class="proc-node">Build trust and pay people</div><div class="proc-arrow">→</div>
+      <div class="proc-node">Design together</div><div class="proc-arrow">→</div>
+      <div class="proc-node hl">Hand over decisions</div><div class="proc-arrow">→</div>
+      <div class="proc-node">Put it in writing</div>
     </div>
   </div>
 </section>
@@ -355,9 +346,9 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <h3><span class="footer-brand-dot"></span>Dalbert&thinsp;&times;&thinsp;CivicMakers</h3>
-      <p>A lived experience–led civic design partnership combining firsthand community knowledge with a decade of human-centered design practice.</p>
-      <p style="margin-top:16px;font-size:.8rem;">Dalbert Design × CivicMakers · Bay Area, California<br/>Fiscally sponsored by Realize Impact, a 501(c)(3) public charity.</p>
+      <h3><span class="footer-brand-dot"></span>Dalbert Design</h3>
+      <p>A lived experience–led practice helping institutions and communities move decisions closer to the people they affect.</p>
+      <p style="margin-top:16px;font-size:.8rem;">Antioch, California<br/>Fiscally sponsored by Realize Impact, a 501(c)(3) public charity.</p>
     </div>
     <div class="footer-col">
       <h4>Site</h4>
@@ -365,30 +356,28 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="work.html">Our Work</a></li>
+        <li><a href="coco-go-big.html">CoCo Go BIG</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="our-guide.html">Our Guide</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Organizations</h4>
+      <h4>Partners</h4>
       <ul>
-        <li><a href="https://dalbert.design" target="_blank" rel="noopener">Dalbert Design</a></li>
+        <li><a href="https://focusstrategies.net/" target="_blank" rel="noopener">Focus Strategies</a></li>
         <li><a href="https://civicmakers.com" target="_blank" rel="noopener">CivicMakers</a></li>
-        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Connect</h4>
       <ul>
         <li><a href="contact.html">Get in touch</a></li>
-        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI Framework</a></li>
+        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 Dalbert Design &amp; CivicMakers. All rights reserved.</span>
-    <span><a href="https://dalbert.design">dalbert.design</a> &nbsp;×&nbsp; <a href="https://civicmakers.com">civicmakers.com</a></span>
+    <span>© 2026 Dalbert Design. All rights reserved.</span>
+    <span><a href="index.html">dalbert.design</a></span>
   </div>
 </footer><script>
   /* NAV scroll */
