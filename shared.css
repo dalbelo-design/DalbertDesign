@@ -405,3 +405,12 @@ footer {
   .nav-logo-dot { animation: none; }
   .fade-up { transition: none; opacity: 1; transform: none; }
 }
+
+/* Photos */
+.photo { margin: 0; }
+.photo img { display: block; width: 100%; height: auto; object-fit: cover; object-position: 50% 30%; border-radius: var(--r-md); }
+.photo figcaption { font-size: .88rem; line-height: 1.5; color: #6b6b6b; margin-top: 10px; }
+.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 24px; margin: 32px 0 8px; }
+.move .photos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin-bottom: 0; }
+.move p + .photos { margin-top: 24px; }
+.case-card .photo { max-width: 640px; margin-bottom: 24px; }
