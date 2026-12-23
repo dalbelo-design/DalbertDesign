@@ -497,3 +497,12 @@ body .photos { margin: 20px 0 0; }
   body .cta-band { padding: 38px var(--gutter); margin: 8px 0 28px; }
   body .phase, body .org-card, body .person, body .svc, body .value-card, body .case-card, body .leli-card { padding: 24px; }
 }
+
+/* Report covers */
+.rep-cover { display: block; width: 170px; margin-bottom: 16px; }
+.rep-cover img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--mist); box-shadow: 0 6px 18px rgba(14,15,20,.12); transition: transform .2s; }
+.rep-cover:hover img { transform: translateY(-3px); }
+.rep-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+body .rep-grid .rep { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; padding: 24px; border: 0; border-radius: var(--r-md); background: var(--paper); }
+@media (max-width: 900px) { .rep-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .rep-grid { grid-template-columns: 1fr; } }
