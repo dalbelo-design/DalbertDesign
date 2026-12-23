@@ -458,3 +458,6 @@ footer {
 /* Six menu links need more room: use the menu button on tablets */
 @media (max-width: 940px) { nav .nav-links { display: none; } nav .nav-hamburger { display: flex; } }
 .nav-links a, .nav-logo { white-space: nowrap; }
+
+@media (min-width: 861px) { .photos-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .photos-3 { grid-template-columns: 1fr; } }
