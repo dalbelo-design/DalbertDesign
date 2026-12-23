@@ -454,3 +454,7 @@ footer {
 .pill-base { grid-column: 1 / -1; background: var(--sage); color: var(--white); }
 .pill-base ul { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 32px; line-height: 1.5; }
 @media (max-width: 640px) { .pills { grid-template-columns: 1fr; } }
+
+/* Six menu links need more room: use the menu button on tablets */
+@media (max-width: 940px) { nav .nav-links { display: none; } nav .nav-hamburger { display: flex; } }
+.nav-links a, .nav-logo { white-space: nowrap; }
