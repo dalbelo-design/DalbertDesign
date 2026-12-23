@@ -461,3 +461,39 @@ footer {
 
 @media (min-width: 861px) { .photos-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 860px) { .photos-3 { grid-template-columns: 1fr; } }
+
+/* ── Tight spacing: one place that controls the gaps on every page ── */
+body section:not(.hero) { padding: 36px var(--gutter); }
+body section.sec-band { padding: 20px 3vw; }
+body section.sec-join { padding-top: 4px; }
+body .page-hero { padding-bottom: 76px; }
+body .page-hero + section { padding-top: 16px; }
+body .hero { min-height: min(82svh, 680px); }
+body .band-dark, body .band-sage { padding: 44px 5vw; }
+body .cta-band { padding: 40px 6vw; margin: 8px 3vw 36px; }
+body .ladder, body .offer-grid, body .what-grid, body .services-grid, body .serve-grid, body .values-grid, body .leli-card, body .faq-list, body .t-stack { margin-top: 28px; }
+body .cases-list { margin-top: 8px; }
+body .contact-grid { gap: 48px; }
+body .worked { margin-top: 24px; }
+body .txt-link { margin-top: 14px; }
+body .credit { margin-top: 14px; }
+body .phase, body .org-card, body .person { padding: 28px 30px; }
+body .svc, body .value-card { padding: 28px 30px; }
+body .what-card { padding: 24px 28px; }
+body .serve-card { padding: 24px; }
+body .case-card { padding: 30px 40px; }
+body .leli-card { padding: 36px 40px; }
+body .move { padding: 24px 0; }
+body .rep { padding: 22px 0; }
+body .appr, body .appr-steps { margin-top: 24px; }
+body .pills { margin-top: 20px; }
+body .photos { margin: 20px 0 0; }
+@media (max-width: 640px) {
+  body section:not(.hero) { padding: 30px var(--gutter); }
+  body section.sec-band { padding: 12px 0; }
+  body section.sec-join { padding-top: 4px; }
+  body .page-hero + section { padding-top: 12px; }
+  body .band-dark, body .band-sage { padding: 38px var(--gutter); }
+  body .cta-band { padding: 38px var(--gutter); margin: 8px 0 28px; }
+  body .phase, body .org-card, body .person, body .svc, body .value-card, body .case-card, body .leli-card { padding: 24px; }
+}
