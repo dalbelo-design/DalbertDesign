@@ -506,3 +506,11 @@ body .photos { margin: 20px 0 0; }
 body .rep-grid .rep { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; padding: 24px; border: 0; border-radius: var(--r-md); background: var(--paper); }
 @media (max-width: 900px) { .rep-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .rep-grid { grid-template-columns: 1fr; } }
+
+/* Comment Studio page */
+section[id] { scroll-margin-top: 72px; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.jump a { font-size: .9rem; font-weight: 600; color: var(--white); border: 1.5px solid rgba(255,255,255,.4); border-radius: var(--r-pill); padding: 8px 18px; }
+.jump a:hover { border-color: var(--white); }
+body #reports .rep { background: var(--white); }
+@media (min-width: 641px) { .rep-grid .rep-cover { height: 220px; display: flex; align-items: flex-end; } }
