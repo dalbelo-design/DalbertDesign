@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="shared.css?v=11" />
+  <link rel="stylesheet" href="shared.css?v=12" />
   <style>
 
     /* ── TOKENS — exact match to leli.design ── */
@@ -291,8 +291,16 @@
   </div>
 </div>
 
-<section class="hero">
+<section class="hero hero-split">
   <canvas class="hero-canvas" id="radar-canvas" aria-hidden="true"></canvas>
+  <div class="slides" id="slides" role="region" aria-roledescription="slideshow" aria-label="Photos of Loren">
+      <div class="slide-track" tabindex="0">
+        <figure class="slide" role="group" aria-label="1 of 3"><img src="images/evening.jpg" alt="Loren Dalbert standing with Assemblymember Laura Friedman and a fellow advocate" style="object-position:50% 30%;" fetchpriority="high"><figcaption>With Assemblymember Laura Friedman and a fellow advocate at the Capitol</figcaption></figure>
+        <figure class="slide" role="group" aria-label="2 of 3"><img src="images/capitol.jpg" alt="Loren Dalbert with eight other advocates in front of the California State Capitol" style="object-position:50% 50%;"><figcaption>With fellow advocates outside the State Capitol in Sacramento</figcaption></figure>
+        <figure class="slide" role="group" aria-label="3 of 3"><img src="images/rally.jpg" alt="Loren Dalbert and his son holding photo frames that read “Hands off our safety net: no cuts, no delays”" style="object-position:50% 60%;"><figcaption>With my son, advocating at the Capitol</figcaption></figure>
+      </div>
+      <div class="sl-ctrl"><button type="button" class="sl-btn" id="sl-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="sl-dot" aria-label="Show photo 1"></button><button type="button" class="sl-dot" aria-label="Show photo 2"></button><button type="button" class="sl-dot" aria-label="Show photo 3"></button><button type="button" class="sl-btn" id="sl-next" aria-label="Next photo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="sl-btn" id="sl-play" aria-label="Pause slideshow"><span class="i-pause"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></span><span class="i-play"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></span></button></div>
+  </div>
   <div class="hero-content">
     <h1 class="hero-headline">Lived experience, <em>built into the work.</em></h1>
     <p class="hero-sub">I’m Loren Dalbert. I evaluate homelessness programs, and I help counties and their partners bring people with lived experience into the work in ways that change it.</p>
@@ -470,6 +478,27 @@
     raf=requestAnimationFrame(draw);
     document.addEventListener('visibilitychange',()=>{ if(document.hidden) cancelAnimationFrame(raf); else raf=requestAnimationFrame(draw); });
   })();
+</script>
+<script>
+(function(){
+  const box=document.getElementById('slides'),tr=box.querySelector('.slide-track'),dots=[...box.querySelectorAll('.sl-dot')],play=document.getElementById('sl-play');
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches; let on=!calm,hold=false;
+  const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+  const go=i=>tr.scrollTo({left:((i+dots.length)%dots.length)*tr.clientWidth,behavior:calm?'auto':'smooth'});
+  const mark=()=>dots.forEach((d,i)=>d.setAttribute('aria-current',i===cur()));
+  const set=v=>{on=v;box.classList.toggle('paused',!on);play.setAttribute('aria-label',on?'Pause slideshow':'Play slideshow');};
+  dots.forEach((d,i)=>d.addEventListener('click',()=>{set(false);go(i);}));
+  document.getElementById('sl-prev').addEventListener('click',()=>{set(false);go(cur()-1);});
+  document.getElementById('sl-next').addEventListener('click',()=>{set(false);go(cur()+1);});
+  play.addEventListener('click',()=>set(!on));
+  tr.addEventListener('scroll',mark,{passive:true});
+  tr.addEventListener('touchstart',()=>set(false),{passive:true});
+  tr.addEventListener('mouseenter',()=>hold=true); tr.addEventListener('mouseleave',()=>hold=false);
+  let w=tr.clientWidth,at=0; tr.addEventListener('scroll',()=>{if(tr.clientWidth===w)at=cur();},{passive:true});
+  addEventListener('resize',()=>{if(tr.clientWidth!==w){w=tr.clientWidth;tr.scrollTo({left:at*w,behavior:'instant'});}});
+  setInterval(()=>{if(on&&!hold&&!document.hidden)go(cur()+1);},6000);
+  set(on);mark();
+})();
 </script>
 </body>
 </html>

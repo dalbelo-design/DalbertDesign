@@ -559,3 +559,25 @@ body #reports .rep { background: var(--white); }
 .me img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-md); }
 .me p { line-height: 1.7; max-width: 62ch; margin-top: 12px; color: #3a3a3a; }
 @media (max-width: 760px) { .job { grid-template-columns: 1fr; gap: 10px; } .me { grid-template-columns: 1fr; gap: 24px; } .me img { max-width: 220px; } }
+/* Home slideshow */
+body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); gap: 56px; align-items: center; min-height: 0; padding: 116px var(--gutter) 48px; }
+.hero-split .hero-content { grid-column: 1; grid-row: 1; align-items: flex-start; text-align: left; padding: 0; margin: 0; gap: 1.5rem; }
+.hero-split .hero-headline { font-size: clamp(2.1rem,5vw,4rem); }
+.hero-split .hero-actions { justify-content: flex-start; }
+.slides { grid-column: 2; grid-row: 1; position: relative; z-index: 2; min-width: 0; }
+.slide-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--r-md); }
+.slide-track::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.slide img { display: block; width: 100%; aspect-ratio: 6/5; object-fit: cover; border-radius: var(--r-md); }
+.slide figcaption { padding-top: 10px; font-size: 1rem; line-height: 1.45; color: #4a4a4a; }
+.sl-ctrl { display: flex; align-items: center; margin: 4px 0 0 -12px; }
+.sl-btn, .sl-dot { background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); display: grid; place-items: center; height: 44px; }
+.sl-btn { width: 44px; } .sl-dot { width: 28px; }
+.sl-dot::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #b9b7c6; }
+.sl-dot[aria-current="true"]::before { background: var(--signal); }
+.sl-btn:focus-visible, .sl-dot:focus-visible, .slide-track:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; border-radius: 8px; }
+#sl-play { margin-left: auto; } #sl-play span { display: grid; } .i-play, .paused .i-pause { display: none !important; } .paused .i-play { display: grid !important; }
+@media (max-width: 860px) {
+  body .hero.hero-split { grid-template-columns: minmax(0,1fr); gap: 16px; padding: 84px var(--gutter) 36px; }
+  .slides, .hero-split .hero-content { grid-column: 1; grid-row: auto; }
+}
