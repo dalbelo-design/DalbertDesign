@@ -568,7 +568,7 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
 .slide-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--r-md); }
 .slide-track::-webkit-scrollbar { display: none; }
 .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; scroll-snap-stop: always; }
-.slide img { display: block; width: 100%; aspect-ratio: 6/5; object-fit: cover; border-radius: var(--r-md); }
+.slide img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-md); }
 .slide figcaption { padding-top: 10px; font-size: 1rem; line-height: 1.45; color: #4a4a4a; }
 .sl-ctrl { display: flex; align-items: center; margin: 4px 0 0 -12px; }
 .sl-btn, .sl-dot { background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); display: grid; place-items: center; height: 44px; }
