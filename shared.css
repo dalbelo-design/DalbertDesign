@@ -585,7 +585,7 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
 .studio { display: grid; grid-template-columns: minmax(0,260px) minmax(0,1fr); gap: 48px; align-items: start; }
 .studio > img { width: 100%; height: auto; border-radius: var(--r-md); }
 .studio p { color: rgba(255,255,255,.8); line-height: 1.7; margin-top: 12px; max-width: 66ch; } .studio p a { color: var(--white); text-decoration: underline; }
-.studio h3 { color: var(--white); font-family: var(--font-display); font-size: 1.3rem; margin-top: 24px; }
+.studio h4 { color: var(--white); font-family: var(--font-display); font-size: 1.3rem; margin-top: 24px; }
 .studio .credit { font-size: .88rem; color: rgba(255,255,255,.65); }
 .spec { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 4px; margin: 18px 0 0; padding: 0; }
 .spec li { padding: 10px 4px; text-align: center; font-size: .88rem; font-weight: 600; color: rgba(255,255,255,.75); background: rgba(255,255,255,.1); border-radius: 6px; }
@@ -602,3 +602,7 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
 }
 @media (min-width: 861px) and (max-width: 1240px) { .spec { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 .slide figcaption small { display: block; font-size: .85rem; color: #6b6b6b; }
+/* Past work */
+.past-head { --g: calc(var(--gutter) - 3vw); margin-bottom: 20px; padding: 0 var(--g); max-width: calc(1100px + 2 * var(--g)) !important; }
+.studio .studio-title { color: var(--white); font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -.01em; }
+@media (max-width: 640px) { .past-head { --g: var(--gutter); } }
