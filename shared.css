@@ -601,3 +601,4 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
   .studio > img { max-width: 240px; } .studio > div { grid-column: 2; grid-row: 1 / span 2; } .studio-photo { grid-column: 1; grid-row: 2; }
 }
 @media (min-width: 861px) and (max-width: 1240px) { .spec { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+.slide figcaption small { display: block; font-size: .85rem; color: #6b6b6b; }
