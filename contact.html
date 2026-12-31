@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="shared.css?v=10" />
+  <link rel="stylesheet" href="shared.css?v=11" />
   <style>
 
     /* ── TOKENS — exact match to leli.design ── */
@@ -256,13 +256,11 @@
     Dalbert Design
   </a>
   <div class="nav-links">
-    <a href="index.html" class="">Home</a>
-    <a href="approach.html" class="">Approach</a>
-    <a href="services.html" class="">Services</a>
-    <a href="work.html" class="">Our Work</a>
-    <a href="comment-studio.html" class="">Comment Studio</a>
-    <a href="about.html" class="">About</a>
-    <a href="contact.html" class="nav-cta active">Work with us</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#work">Current Work</a>
+    <a href="index.html#partners">Partners</a>
+    <a href="index.html#about">About</a>
+    <a href="contact.html" class="nav-cta active">Get in touch</a>
   </div>
   <div class="nav-hamburger" role="button" aria-label="Open menu" tabindex="0">
     <span></span><span></span><span></span>
@@ -281,21 +279,19 @@
       </button>
     </div>
     <div class="nav-drawer-links">
-      <a href="index.html" class="">Home</a>
-      <a href="approach.html" class="">Approach</a>
-      <a href="services.html" class="">Services</a>
-      <a href="work.html" class="">Our Work</a>
-      <a href="comment-studio.html" class="">Comment Studio</a>
-      <a href="about.html" class="">About</a>
-    </div>
-    <div class="nav-drawer-cta"><a href="contact.html">Work with us</a></div>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#work">Current Work</a>
+    <a href="index.html#partners">Partners</a>
+    <a href="index.html#about">About</a>
+  </div>
+    <div class="nav-drawer-cta"><a href="contact.html">Get in touch</a></div>
   </div>
 </div>
 <div class="page-hero">
   <div class="page-hero-inner">
     <div class="section-eyebrow fade-up">Let's talk</div>
     <h1 class="section-title fade-up">Start a <em>conversation.</em></h1>
-    <p class="section-body fade-up">Tell us what you're working on. We respond within two business days to talk through whether and how we can help.</p>
+    <p class="section-body fade-up">Tell me what you’re working on. I respond within two business days to talk through whether and how I can help.</p>
   </div>
 </div>
 
@@ -304,24 +300,23 @@
     <div class="contact-grid">
       <aside class="fade-up">
         <div class="sidebar-label">Your contact</div>
-        <div class="c-person"><div class="c-av av-d">L</div><div><div class="c-name">Loren Dalbert</div><div class="c-role">Founder &amp; Principal</div><span class="c-org tag-sage" style="background:var(--sage-lt);color:var(--sage);">Dalbert Design</span></div></div>
+        <div class="c-person"><div class="c-av av-d">L</div><div><div class="c-name">Loren Dalbert</div><div class="c-role">Founder and consultant</div><span class="c-org tag-sage" style="background:var(--sage-lt);color:var(--sage);">Dalbert Design</span></div></div>
         <div class="sidebar-divider"></div>
-        <div class="sidebar-info-label">Where we work</div>
-        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">Contra Costa County (primary)</span></div>
-        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">Bay Area, California</span></div>
-        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">Statewide &amp; remote engagements</span></div>
+        <div class="sidebar-info-label">Where I work</div>
+        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">Contra Costa County (home base)</span></div>
+        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">San Francisco Bay Area</span></div>
+        <div class="s-loc"><div class="s-dot"></div><span class="s-txt">Statewide, out of state, and remote</span></div>
         <div class="sidebar-divider"></div>
         <div class="sidebar-info-label">Related</div>
         <div class="s-links">
           <a href="https://leli.design" target="_blank" rel="noopener" class="s-link" style="color:var(--sage);">leli.design ↗︎</a>
-          <a href="https://focusstrategies.net/" target="_blank" rel="noopener" class="s-link" style="color:#6b6b6b;">Our partner, Focus Strategies ↗︎</a>
-          <a href="https://civicmakers.com" target="_blank" rel="noopener" class="s-link" style="color:#6b6b6b;">Our partner, CivicMakers ↗︎</a>
+          <a href="https://focusstrategies.net/" target="_blank" rel="noopener" class="s-link" style="color:#6b6b6b;">Focus Strategies ↗︎</a>
         </div>
       </aside>
       <div class="fade-up">
         <div class="form-card">
           <div id="form-body">
-            <div class="form-title">Tell us about your project</div>
+            <div class="form-title">Tell me about your project</div>
             <p class="form-sub">Whether you have a specific scope or just a challenge you're trying to figure out — start here. No polished brief required.</p>
             <form id="contact-form" novalidate>
               <div class="form-row" style="margin-bottom:20px;">
@@ -330,12 +325,11 @@
               </div>
               <div class="fg"><label for="email">Email address <span>*</span></label><input type="email" id="email" name="email" placeholder="you@organization.gov" required autocomplete="email"></div>
               <div class="fg"><label for="org">Organization</label><input type="text" id="org" name="organization" placeholder="Department or agency name" autocomplete="organization"></div>
-              <div class="fg"><label for="interest">Primary area of interest</label><select id="interest" name="reason"><option value="" disabled selected>Select one…</option><option>Moving decisions to community</option><option>Assessing our community engagement</option><option>Lived experience integration</option><option>Strategic &amp; implementation planning</option><option>Community &amp; stakeholder engagement</option><option>Service design &amp; evaluation</option><option>Gap analysis &amp; diagnostics</option><option>Training &amp; capacity building</option><option>General inquiry / not sure yet</option></select></div>
-              <div class="fg"><label>Topics relevant to your work</label><div class="check-grid"><div class="check-opt"><input type="checkbox" id="t1" name="topics" value="Housing"><label for="t1">Housing &amp; Homelessness</label></div><div class="check-opt"><input type="checkbox" id="t2" name="topics" value="Workforce"><label for="t2">Workforce Development</label></div><div class="check-opt"><input type="checkbox" id="t3" name="topics" value="Health"><label for="t3">Health &amp; Behavioral Health</label></div><div class="check-opt"><input type="checkbox" id="t4" name="topics" value="Equity"><label for="t4">Equity &amp; Inclusion</label></div><div class="check-opt"><input type="checkbox" id="t5" name="topics" value="Planning"><label for="t5">County / City Planning</label></div><div class="check-opt"><input type="checkbox" id="t6" name="topics" value="Education"><label for="t6">Education &amp; Youth</label></div></div></div>
+              <div class="fg"><label for="interest">Primary area of interest</label><select id="interest" name="reason"><option value="" disabled selected>Select one…</option><option>Homelessness program evaluation</option><option>Lived experience co-design</option><option>Lived experience implementation</option><option>Evaluating lived experience work</option><option>Strategic &amp; implementation planning</option><option>General inquiry / not sure yet</option></select></div>
               <div class="fg"><label for="msg">What are you working on? <span>*</span></label><textarea id="msg" name="message" placeholder="Describe the challenge or initiative. No polished brief needed — just tell us what's going on." required></textarea></div>
               <div class="fg"><label for="timeline">Rough timeline</label><select id="timeline" name="timeline"><option value="" disabled selected>Select…</option><option>Immediately (within a month)</option><option>Short-term (1–3 months)</option><option>Medium-term (3–6 months)</option><option>Planning for next fiscal year</option><option>Exploratory / not sure yet</option></select></div>
               <button type="submit" class="submit-btn" id="submit-btn">Send message</button>
-              <p class="form-note" id="form-note">We typically respond within two business days.</p>
+              <p class="form-note" id="form-note">I typically respond within two business days.</p>
             </form>
           </div>
           <div class="form-success" id="form-success">
@@ -354,12 +348,10 @@
     <div class="section-eyebrow fade-up">Common questions</div>
     <h2 class="section-title fade-up">Before you reach out, <em>some answers.</em></h2>
     <div class="faq-list fade-up">
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">What kinds of organizations do you work with?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">We primarily partner with county departments, government agencies, and nonprofits working on housing, homelessness, workforce development, health, and community equity. We work best with clients who see lived experience as a genuine asset to their work — and want to build that into how decisions get made.</div></div>
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">Do you work outside Contra Costa County?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Yes. Contra Costa County is home base, and we take on work across California and remotely for the right projects.</div></div>
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">How do you work with your partners?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Both are separate organizations. We work with Focus Strategies on homelessness strategic planning, implementation planning, and evaluation. We work with CivicMakers on participatory budgeting, community-governed funds, and shared governance, and when a project needs a larger team or deeper service design. We're clear with you up front about who is doing what and why.</div></div>
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">What does a typical engagement look like?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Every engagement is different — some are short-term diagnostics (6–8 weeks), others are multi-year implementation partnerships. We start with a conversation to understand what you're working on, then propose a scope that fits your actual need and budget. No boilerplate packages.</div></div>
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">How do you handle lived experience compensation?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Compensation for lived experience advisors is non-negotiable for us. We help clients build appropriate compensation structures into their budgets and contracts. This includes preparation time, participation time, and follow-up — we won't design engagement that extracts community knowledge without fair return.</div></div>
-      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">Are you available for speaking or training engagements?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Yes. We offer workshops, training sessions, and speaking engagements on lived experience integration, human-centered design, co-design methods, and trauma-informed practice. Use the form above or reach out directly.</div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">What kinds of organizations do you work with?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">I work mostly with county departments, continuums of care, and the consulting teams that support them on homelessness planning, programs, and evaluation.</div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">Do you work outside Contra Costa County?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">Yes. Current projects are in Contra Costa and San Mateo counties in California and Multnomah County, Oregon.</div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">How do you work with your partners?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">I work with Focus Strategies on homelessness strategic planning, implementation planning, and evaluation. We’re separate organizations, and you’ll know up front who is doing what.</div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0">How do you handle lived experience compensation?<span class="faq-chev"><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span></div><div class="faq-a">People should be paid for their expertise. I help agencies build fair compensation into budgets and contracts, including preparation time, participation, and follow-up.</div></div>
     </div>
   </div>
 </section>
@@ -368,33 +360,20 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <h3><span class="footer-brand-dot"></span>Dalbert Design</h3>
-      <p>Helping communities lead, design, and own the public programs and dollars that shape their lives.</p>
+      <p>Homelessness program evaluation and lived experience consulting.</p>
       <p style="margin-top:16px;font-size:.8rem;">Antioch, California</p>
     </div>
     <div class="footer-col">
       <h4>Site</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="approach.html">Approach</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="work.html">Our Work</a></li>
-        <li><a href="comment-studio.html">Comment Studio</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
+      <ul><li><a href="index.html#services">Services</a></li><li><a href="index.html#work">Current Work</a></li><li><a href="index.html#partners">Partners</a></li><li><a href="index.html#about">About</a></li></ul>
     </div>
     <div class="footer-col">
       <h4>Partners</h4>
-      <ul>
-        <li><a href="https://focusstrategies.net/" target="_blank" rel="noopener">Focus Strategies</a></li>
-        <li><a href="https://civicmakers.com" target="_blank" rel="noopener">CivicMakers</a></li>
-      </ul>
+      <ul><li><a href="https://focusstrategies.net/" target="_blank" rel="noopener">Focus Strategies</a></li><li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li></ul>
     </div>
     <div class="footer-col">
       <h4>Connect</h4>
-      <ul>
-        <li><a href="contact.html">Get in touch</a></li>
-        <li><a href="https://leli.design" target="_blank" rel="noopener">LELI</a></li>
-      </ul>
+      <ul><li><a href="contact.html">Get in touch</a></li></ul>
     </div>
   </div>
   <div class="footer-bottom">
@@ -480,7 +459,7 @@
     } catch(err) {
       btn.disabled = false;
       btn.textContent = 'Send message';
-      note.textContent = 'Connection error — please email us directly at loren@dalbert.design';
+      note.textContent = 'Connection error — please email me directly at loren@dalbert.design';
       note.style.color = 'var(--signal)';
       console.error('Form submission error:', err);
     }

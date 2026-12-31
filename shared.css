@@ -547,3 +547,15 @@ body #reports .rep { background: var(--white); }
 .chips span { border: 1.5px solid var(--sage); color: var(--sage); border-radius: var(--r-pill); padding: 8px 18px; font-weight: 600; font-size: .95rem; }
 @media (max-width: 860px) { .tiles.g3, .steps6 { grid-template-columns: repeat(2, minmax(0,1fr)); } .stage { grid-template-columns: 1fr; gap: 12px; } .stage-name { justify-self: start; min-width: 200px; } }
 @media (max-width: 640px) { .tiles.g3, .tiles.g2, .steps6 { grid-template-columns: 1fr; } .money-row { grid-template-columns: 1fr auto; gap: 4px 12px; } .money-bar { grid-column: 1 / -1; grid-row: 2; } }
+
+/* Focused site */
+.jobs { margin-top: 24px; }
+.job { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 40px; padding: 26px 0; border-top: 1px solid var(--mist); }
+.job h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.4rem; line-height: 1.25; }
+.job-client { font-weight: 600; margin-top: 6px; } .job-tags { color: var(--sage); font-size: .95rem; }
+.job p, .job li { line-height: 1.65; } .job ul { margin: 12px 0 0 20px; color: #3a3a3a; } .job li { margin-top: 4px; }
+.tile .txt-link { display: inline-block; }
+.me { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 56px; align-items: center; }
+.me img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-md); }
+.me p { line-height: 1.7; max-width: 62ch; margin-top: 12px; color: #3a3a3a; }
+@media (max-width: 760px) { .job { grid-template-columns: 1fr; gap: 10px; } .me { grid-template-columns: 1fr; gap: 24px; } .me img { max-width: 220px; } }
