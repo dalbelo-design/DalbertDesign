@@ -606,3 +606,4 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
 .past-head { --g: calc(var(--gutter) - 3vw); margin-bottom: 20px; padding: 0 var(--g); max-width: calc(1100px + 2 * var(--g)) !important; }
 .studio .studio-title { color: var(--white); font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -.01em; }
 @media (max-width: 640px) { .past-head { --g: var(--gutter); } }
+#comment-studio { scroll-margin-top: 80px; }
