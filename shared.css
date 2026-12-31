@@ -581,3 +581,15 @@ body .hero.hero-split { display: grid; grid-template-rows: none; grid-template-c
   body .hero.hero-split { grid-template-columns: minmax(0,1fr); gap: 16px; padding: 84px var(--gutter) 36px; }
   .slides, .hero-split .hero-content { grid-column: 1; grid-row: auto; }
 }
+/* Comment Studio band */
+.studio { display: grid; grid-template-columns: minmax(0,260px) minmax(0,1fr); gap: 48px; align-items: start; }
+.studio > img { width: 100%; height: auto; border-radius: var(--r-md); }
+.studio p { color: rgba(255,255,255,.8); line-height: 1.7; margin-top: 12px; max-width: 66ch; } .studio p a { color: var(--white); text-decoration: underline; }
+.studio h3 { color: var(--white); font-family: var(--font-display); font-size: 1.3rem; margin-top: 24px; }
+.studio .credit { font-size: .88rem; color: rgba(255,255,255,.65); }
+.spec { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 4px; margin: 18px 0 0; padding: 0; }
+.spec li { padding: 10px 4px; text-align: center; font-size: .88rem; font-weight: 600; color: rgba(255,255,255,.75); background: rgba(255,255,255,.1); border-radius: 6px; }
+.spec li.on { background: var(--gold); color: #0e0f14; }
+@media (max-width: 860px) { .studio { grid-template-columns: 1fr; gap: 24px; } .studio > img { max-width: 180px; } }
+@media (max-width: 560px) { .spec { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+html { scroll-padding-top: 64px; }
